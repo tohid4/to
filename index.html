@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHuntur Esports | India's Ultimate BGMI Tournament Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">GH</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text">LOADING BATTLEGROUND...</p>
+        </div>
+    </div>
+
+    <!-- Particles Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Sticky Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">GH</span>
+                <span class="logo-text">GameHuntur</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#hero">Home</a>
+                <a href="#modes">Modes</a>
+                <a href="#prizes">Prizes</a>
+                <a href="#register">Register</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#results">Results</a>
+                <a href="#rules">Rules</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">INDIA'S #1 BGMI TOURNAMENT</div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="title-glow">GameHuntur</span>
+                <span class="title-sub">ESPORTS</span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll">India's Ultimate BGMI Tournament Platform</p>
+            <p class="hero-desc animate-on-scroll">Compete. Conquer. Champion.</p>
+            <div class="hero-buttons animate-on-scroll">
+                <a href="#register" class="btn btn-primary btn-glow">
+                    <i class="fas fa-gamepad"></i> Join Tournament
+                </a>
+                <a href="https://youtube.com/@GameHunturLive" target="_blank" class="btn btn-secondary">
+                    <i class="fas fa-play-circle"></i> Watch Live
+                </a>
+            </div>
+            <div class="hero-stats animate-on-scroll">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5000">0</span>+
+                    <span class="stat-label">Players</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="200">0</span>+
+                    <span class="stat-label">Tournaments</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="500000">0</span>+
+                    <span class="stat-label">Prize Given</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section id="countdown">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Next Tournament Starts In</h2>
+            <div class="countdown-timer animate-on-scroll">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournament Modes -->
+    <section id="modes">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Tournament Modes</h2>
+            <p class="section-subtitle animate-on-scroll">Choose your battleground</p>
+            <div class="modes-grid">
+                <div class="mode-card animate-on-scroll">
+                    <div class="mode-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>SOLO</h3>
+                    <p>1v1 Battle Royale</p>
+                    <div class="mode-details">
+                        <span><i class="fas fa-users"></i> 100 Players</span>
+                        <span><i class="fas fa-map"></i> Erangel</span>
+                    </div>
+                    <a href="#register" class="btn btn-small btn-glow">Register Now</a>
+                </div>
+                <div class="mode-card animate-on-scroll">
+                    <div class="mode-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>DUO</h3>
+                    <p>2v2 Battle Royale</p>
+                    <div class="mode-details">
+                        <span><i class="fas fa-users"></i> 50 Teams</span>
+                        <span><i class="fas fa-map"></i> Miramar</span>
+                    </div>
+                    <a href="#register" class="btn btn-small btn-glow">Register Now</a>
+                </div>
+                <div class="mode-card animate-on-scroll">
+                    <div class="mode-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>SQUAD</h3>
+                    <p>4v4 Battle Royale</p>
+                    <div class="mode-details">
+                        <span><i class="fas fa-users"></i> 25 Teams</span>
+                        <span><i class="fas fa-map"></i> Sanhok</span>
+                    </div>
+                    <a href="#register" class="btn btn-small btn-glow">Register Now</a>
+                </div>
+                <div class="mode-card animate-on-scroll">
+                    <div class="mode-icon">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <h3>TDM</h3>
+                    <p>Team Deathmatch</p>
+                    <div class="mode-details">
+                        <span><i class="fas fa-users"></i> 4v4</span>
+                        <span><i class="fas fa-map"></i> Warehouse</span>
+                    </div>
+                    <a href="#register" class="btn btn-small btn-glow">Register Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prize Pool Section -->
+    <section id="prizes">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Prize Pool</h2>
+            <p class="section-subtitle animate-on-scroll">Win big, play bigger</p>
+            <div class="prizes-grid">
+                <div class="prize-card animate-on-scroll">
+                    <div class="prize-badge">DAILY</div>
+                    <div class="prize-icon"><i class="fas fa-trophy"></i></div>
+                    <h3>Daily Scrims</h3>
+                    <div class="prize-amount">&#8377;5,000</div>
+                    <ul class="prize-breakdown">
+                        <li><span>1st Place</span><span>&#8377;2,500</span></li>
+                        <li><span>2nd Place</span><span>&#8377;1,500</span></li>
+                        <li><span>3rd Place</span><span>&#8377;1,000</span></li>
+                    </ul>
+                    <a href="#register" class="btn btn-small btn-glow">Enter Now</a>
+                </div>
+                <div class="prize-card featured animate-on-scroll">
+                    <div class="prize-badge">WEEKLY</div>
+                    <div class="prize-icon"><i class="fas fa-crown"></i></div>
+                    <h3>Weekly Tournament</h3>
+                    <div class="prize-amount">&#8377;25,000</div>
+                    <ul class="prize-breakdown">
+                        <li><span>1st Place</span><span>&#8377;12,000</span></li>
+                        <li><span>2nd Place</span><span>&#8377;8,000</span></li>
+                        <li><span>3rd Place</span><span>&#8377;5,000</span></li>
+                    </ul>
+                    <a href="#register" class="btn btn-small btn-glow">Enter Now</a>
+                </div>
+                <div class="prize-card animate-on-scroll">
+                    <div class="prize-badge">MONTHLY</div>
+                    <div class="prize-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Monthly Championship</h3>
+                    <div class="prize-amount">&#8377;1,00,000</div>
+                    <ul class="prize-breakdown">
+                        <li><span>1st Place</span><span>&#8377;50,000</span></li>
+                        <li><span>2nd Place</span><span>&#8377;30,000</span></li>
+                        <li><span>3rd Place</span><span>&#8377;20,000</span></li>
+                    </ul>
+                    <a href="#register" class="btn btn-small btn-glow">Enter Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Register Now</h2>
+            <p class="section-subtitle animate-on-scroll">Secure your spot in the battleground</p>
+            <div class="register-wrapper animate-on-scroll">
+                <form id="registrationForm" class="register-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-shield-alt"></i> Team Name</label>
+                            <input type="text" name="teamName" placeholder="Enter your team name" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-user-crown"></i> Leader Name</label>
+                            <input type="text" name="leaderName" placeholder="Enter leader name" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-id-badge"></i> BGMI ID</label>
+                            <input type="text" name="bgmiId" placeholder="Enter your BGMI ID" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fab fa-whatsapp"></i> WhatsApp Number</label>
+                            <input type="tel" name="whatsapp" placeholder="Enter WhatsApp number" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> Email</label>
+                            <input type="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-gamepad"></i> Select Mode</label>
+                            <select name="mode" required>
+                                <option value="">Choose Mode</option>
+                                <option value="solo">Solo - &#8377;50</option>
+                                <option value="duo">Duo - &#8377;100</option>
+                                <option value="squad">Squad - &#8377;200</option>
+                                <option value="tdm">TDM - &#8377;50</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label><i class="fas fa-camera"></i> Upload Payment Screenshot</label>
+                            <div class="file-upload">
+                                <input type="file" name="screenshot" id="screenshot" accept="image/*" required>
+                                <label for="screenshot" class="file-label">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <span>Click to upload screenshot</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-glow btn-large">
+                        <i class="fas fa-paper-plane"></i> Submit Registration
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Entry Fees Section -->
+    <section id="fees">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Entry Fees</h2>
+            <p class="section-subtitle animate-on-scroll">Affordable entry, massive rewards</p>
+            <div class="fees-grid">
+                <div class="fee-card animate-on-scroll">
+                    <div class="fee-mode">SOLO</div>
+                    <div class="fee-amount">&#8377;50</div>
+                    <p>Per Player</p>
+                </div>
+                <div class="fee-card animate-on-scroll">
+                    <div class="fee-mode">DUO</div>
+                    <div class="fee-amount">&#8377;100</div>
+                    <p>Per Team</p>
+                </div>
+                <div class="fee-card animate-on-scroll">
+                    <div class="fee-mode">SQUAD</div>
+                    <div class="fee-amount">&#8377;200</div>
+                    <p>Per Team</p>
+                </div>
+            </div>
+            <div class="payment-section animate-on-scroll">
+                <div class="qr-code">
+                    <div class="qr-placeholder">
+                        <i class="fas fa-qrcode"></i>
+                        <p>Scan to Pay</p>
+                    </div>
+                </div>
+                <div class="upi-details">
+                    <h3>Pay via UPI</h3>
+                    <div class="upi-id">
+                        <span>UPI ID:</span>
+                        <strong id="upiId">gamehuntur@upi</strong>
+                        <button class="copy-btn" onclick="copyUPI()">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                    <p class="payment-note">
+                        <i class="fas fa-info-circle"></i>
+                        Pay the entry fee and upload screenshot in the registration form
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Match Schedule -->
+    <section id="schedule">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Live Match Schedule</h2>
+            <p class="section-subtitle animate-on-scroll">Upcoming battles</p>
+            <div class="schedule-grid">
+                <div class="schedule-card animate-on-scroll">
+                    <div class="schedule-date">
+                        <span class="day">12</span>
+                        <span class="month">MAY</span>
+                    </div>
+                    <div class="schedule-info">
+                        <h3>Daily Scrims - Squad</h3>
+                        <p><i class="fas fa-clock"></i> 8:00 PM IST</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Erangel</p>
+                        <span class="schedule-status live">REGISTERING</span>
+                    </div>
+                </div>
+                <div class="schedule-card animate-on-scroll">
+                    <div class="schedule-date">
+                        <span class="day">13</span>
+                        <span class="month">MAY</span>
+                    </div>
+                    <div class="schedule-info">
+                        <h3>Weekly Tournament - Duo</h3>
+                        <p><i class="fas fa-clock"></i> 9:00 PM IST</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Miramar</p>
+                        <span class="schedule-status upcoming">UPCOMING</span>
+                    </div>
+                </div>
+                <div class="schedule-card animate-on-scroll">
+                    <div class="schedule-date">
+                        <span class="day">15</span>
+                        <span class="month">MAY</span>
+                    </div>
+                    <div class="schedule-info">
+                        <h3>TDM Challenge</h3>
+                        <p><i class="fas fa-clock"></i> 7:00 PM IST</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Warehouse</p>
+                        <span class="schedule-status upcoming">UPCOMING</span>
+                    </div>
+                </div>
+                <div class="schedule-card animate-on-scroll">
+                    <div class="schedule-date">
+                        <span class="day">18</span>
+                        <span class="month">MAY</span>
+                    </div>
+                    <div class="schedule-info">
+                        <h3>Monthly Championship - Squad</h3>
+                        <p><i class="fas fa-clock"></i> 6:00 PM IST</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Sanhok</p>
+                        <span class="schedule-status upcoming">UPCOMING</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Results Section -->
+    <section id="results">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Live Results</h2>
+            <p class="section-subtitle animate-on-scroll">Latest tournament standings</p>
+            <div class="results-table-wrapper animate-on-scroll">
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Team Name</th>
+                            <th>Kills</th>
+                            <th>Points</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="rank-1">
+                            <td><span class="rank-badge gold">1</span></td>
+                            <td><i class="fas fa-trophy gold-icon"></i> Team Starter</td>
+                            <td>32</td>
+                            <td>98</td>
+                        </tr>
+                        <tr class="rank-2">
+                            <td><span class="rank-badge silver">2</span></td>
+                            <td><i class="fas fa-medal silver-icon"></i> Shadow Killers</td>
+                            <td>28</td>
+                            <td>85</td>
+                        </tr>
+                        <tr class="rank-3">
+                            <td><span class="rank-badge bronze">3</span></td>
+                            <td><i class="fas fa-medal bronze-icon"></i> Dragon Squad</td>
+                            <td>25</td>
+                            <td>78</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-badge">4</span></td>
+                            <td>Night Wolves</td>
+                            <td>22</td>
+                            <td>70</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-badge">5</span></td>
+                            <td>Phoenix Rising</td>
+                            <td>20</td>
+                            <td>65</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-badge">6</span></td>
+                            <td>Thunder Bolts</td>
+                            <td>18</td>
+                            <td>58</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-badge">7</span></td>
+                            <td>Viper X</td>
+                            <td>16</td>
+                            <td>52</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-badge">8</span></td>
+                            <td>Royal Assassins</td>
+                            <td>14</td>
+                            <td>45</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section id="rules">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Tournament Rules</h2>
+            <p class="section-subtitle animate-on-scroll">Fair play, fair game</p>
+            <div class="rules-grid">
+                <div class="rule-card animate-on-scroll">
+                    <div class="rule-icon"><i class="fas fa-ban"></i></div>
+                    <h3>No Hacks</h3>
+                    <p>Any form of hacking, cheating, or using unauthorized software will result in permanent ban and disqualification.</p>
+                </div>
+                <div class="rule-card animate-on-scroll">
+                    <div class="rule-icon"><i class="fas fa-handshake-slash"></i></div>
+                    <h3>No Teaming</h3>
+                    <p>Teaming up with enemy players in solo/duo modes is strictly prohibited. Play fair!</p>
+                </div>
+                <div class="rule-card animate-on-scroll">
+                    <div class="rule-icon"><i class="fas fa-desktop"></i></div>
+                    <h3>Emulator Not Allowed</h3>
+                    <p>Only mobile devices are allowed. Emulator players will be immediately disqualified.</p>
+                </div>
+                <div class="rule-card animate-on-scroll">
+                    <div class="rule-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Respect All Players</h3>
+                    <p>Maintain sportsmanship. Toxic behavior, abuse, or harassment will not be tolerated.</p>
+                </div>
+                <div class="rule-card animate-on-scroll">
+                    <div class="rule-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Late Entry Not Allowed</h3>
+                    <p>Be on time! Players who miss the lobby time will not be given another chance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Promotion Section -->
+    <section id="youtube">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Watch Us Live</h2>
+            <p class="section-subtitle animate-on-scroll">Never miss a tournament</p>
+            <div class="youtube-content animate-on-scroll">
+                <div class="youtube-card">
+                    <div class="youtube-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>@GameHunturLive</h3>
+                    <p>Watch live tournaments, highlights, and exclusive BGMI content</p>
+                    <div class="youtube-stats">
+                        <span><i class="fas fa-users"></i> 10K+ Subscribers</span>
+                        <span><i class="fas fa-video"></i> Daily Streams</span>
+                    </div>
+                    <a href="https://youtube.com/@GameHunturLive" target="_blank" class="btn btn-youtube btn-glow">
+                        <i class="fab fa-youtube"></i> Subscribe Now
+                    </a>
+                </div>
+                <div class="live-stream-card">
+                    <div class="live-badge"><span class="live-dot"></span> LIVE NOW</div>
+                    <div class="stream-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>Click to watch live stream</p>
+                    </div>
+                    <a href="https://youtube.com/@GameHunturLive/live" target="_blank" class="btn btn-primary btn-glow">
+                        <i class="fas fa-play"></i> Watch Live
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Join Section -->
+    <section id="whatsapp">
+        <div class="container">
+            <div class="whatsapp-content animate-on-scroll">
+                <div class="whatsapp-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h2>Join Our WhatsApp Community</h2>
+                <p>Get instant updates about tournaments, results, and exclusive offers!</p>
+                <a href="https://chat.whatsapp.com/your-group-link" target="_blank" class="btn btn-whatsapp btn-glow btn-large">
+                    <i class="fab fa-whatsapp"></i> Join WhatsApp Group
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">GH</span>
+                        <span class="logo-text">GameHuntur Esports</span>
+                    </div>
+                    <p>India's Ultimate BGMI Tournament Platform. Compete, Conquer, Champion.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#modes">Tournament Modes</a>
+                    <a href="#prizes">Prize Pool</a>
+                    <a href="#register">Register</a>
+                    <a href="#rules">Rules</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/gamehuntur" target="_blank" class="social-icon instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/@GameHunturLive" target="_blank" class="social-icon youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://discord.gg/gamehuntur" target="_blank" class="social-icon discord">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                        <a href="mailto:contact@gamehuntur.com" class="social-icon email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> contact@gamehuntur.com</p>
+                    <p><i class="fab fa-whatsapp"></i> +91 XXXXX XXXXX</p>
+                    <p><i class="fab fa-discord"></i> discord.gg/gamehuntur</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GameHuntur Esports. All Rights Reserved.</p>
+                <p>Made with <i class="fas fa-heart" style="color: #ff0040;"></i> for Indian Gamers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Join Button -->
+    <a href="#register" class="floating-btn btn-glow" id="floatingBtn">
+        <i class="fas fa-gamepad"></i>
+        <span>JOIN</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
